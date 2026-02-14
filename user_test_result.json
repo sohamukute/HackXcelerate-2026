@@ -1,0 +1,139 @@
+{
+  "user_id": "test_user_1",
+  "current_task": {
+    "title": "Advanced Graph Algorithm Implementation",
+    "category": "Academic",
+    "difficulty": "Hard",
+    "cognitive_load": 0.9
+  },
+  "previous_task": {
+    "title": "Competitive Programming - Dynamic Programming",
+    "difficulty": "Hard",
+    "cognitive_load": 0.85
+  },
+  "tlx_analysis": {
+    "fatigue_score": 84,
+    "energy_state": "Low"
+  },
+  "generated_timetable": [
+    {
+      "start_time": "06:00",
+      "end_time": "06:45",
+      "title": "Advanced Graph Algorithm Implementation - Continuation",
+      "type": "Light Work",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "06:45",
+      "end_time": "06:55",
+      "title": "Recovery Break",
+      "type": "Break",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "06:55",
+      "end_time": "09:00",
+      "title": "Advanced Graph Algorithm Implementation - Review & Planning",
+      "type": "Light Work",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "title": "Team Standup",
+      "type": "Fixed",
+      "cognitive_intensity": "Medium"
+    },
+    {
+      "start_time": "10:00",
+      "end_time": "10:45",
+      "title": "Advanced Graph Algorithm Implementation - Continuation",
+      "type": "Light Work",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "10:45",
+      "end_time": "10:55",
+      "title": "Recovery Break",
+      "type": "Break",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "10:55",
+      "end_time": "13:00",
+      "title": "Advanced Graph Algorithm Implementation - Review & Planning",
+      "type": "Light Work",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "13:00",
+      "end_time": "14:00",
+      "title": "Lunch",
+      "type": "Fixed",
+      "cognitive_intensity": "Medium"
+    },
+    {
+      "start_time": "14:00",
+      "end_time": "14:35",
+      "title": "Advanced Graph Algorithm Implementation",
+      "type": "Light Work",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "14:35",
+      "end_time": "14:47",
+      "title": "Recovery Break",
+      "type": "Break",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "14:47",
+      "end_time": "15:22",
+      "title": "Advanced Graph Algorithm Implementation - Continuation",
+      "type": "Light Work",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "15:22",
+      "end_time": "15:34",
+      "title": "Recovery Break",
+      "type": "Break",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "15:34",
+      "end_time": "16:09",
+      "title": "Advanced Graph Algorithm Implementation - Continuation",
+      "type": "Light Work",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "16:09",
+      "end_time": "16:21",
+      "title": "Recovery Break",
+      "type": "Break",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "16:21",
+      "end_time": "17:06",
+      "title": "Advanced Graph Algorithm Implementation - Continuation",
+      "type": "Light Work",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "17:06",
+      "end_time": "17:16",
+      "title": "Recovery Break",
+      "type": "Break",
+      "cognitive_intensity": "Low"
+    },
+    {
+      "start_time": "17:16",
+      "end_time": "23:00",
+      "title": "Advanced Graph Algorithm Implementation - Review & Planning",
+      "type": "Light Work",
+      "cognitive_intensity": "Low"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+    "current_task_text": "Deep dive into machine learning research papers on transformer architectures and attention mechanisms, need to understand the mathematical foundations and implementation details",
+    "previous_task_text": "Responded to routine emails and Slack messages from team members",
+    "weekly_routine": {
+        "monday": [
+            {
+                "start_time": "09:00",
+                "end_time": "10:00",
+                "title": "Team Standup",
+                "description": "Daily team synchronization meeting",
+                "category": "Work",
+                "type": "Fixed",
+                "estimated_duration_minutes": 60
+            },
+            {
+                "start_time": "12:00",
+                "end_time": "13:00",
+                "title": "Lunch Break",
+                "description": "Lunch and rest period",
+                "category": "Personal",
+                "type": "Fixed",
+                "estimated_duration_minutes": 60
+            },
+            {
+                "start_time": "16:00",
+                "end_time": "17:00",
+                "title": "Client Meeting",
+                "description": "Weekly client status update",
+                "category": "Work",
+                "type": "Fixed",
+                "estimated_duration_minutes": 60
+            }
+        ],
+        "tuesday": [
+            {
+                "start_time": "10:00",
+                "end_time": "11:00",
+                "title": "Gym Session",
+                "description": "Morning workout",
+                "category": "Physical",
+                "type": "Fixed",
+                "estimated_duration_minutes": 60
+            },
+            {
+                "start_time": "14:00",
+                "end_time": "15:30",
+                "title": "Project Review",
+                "description": "Bi-weekly project review meeting",
+                "category": "Work",
+                "type": "Fixed",
+                "estimated_duration_minutes": 90
+            }
+        ],
+        "wednesday": [],
+        "thursday": [
+            {
+                "start_time": "09:30",
+                "end_time": "10:30",
+                "title": "1-on-1 with Manager",
+                "description": "Weekly check-in",
+                "category": "Work",
+                "type": "Fixed",
+                "estimated_duration_minutes": 60
+            }
+        ],
+        "friday": [
+            {
+                "start_time": "15:00",
+                "end_time": "16:00",
+                "title": "Team Retrospective",
+                "description": "Weekly team retrospective",
+                "category": "Work",
+                "type": "Fixed",
+                "estimated_duration_minutes": 60
+            }
+        ],
+        "saturday": [],
+        "sunday": []
+    },
+    "user_id": "demo_user_123"
+}
